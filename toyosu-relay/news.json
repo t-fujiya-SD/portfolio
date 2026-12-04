@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:04:45+09:00",
+  "updated": "2026-12-04T19:44:51+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -17,53 +17,11 @@
   ],
   "items": [
     {
-      "title": "高松市中央卸売市場 2027年の初せりは1月5日（KSB瀬戸内海放送）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvUVlxSDRnV3VVMUU3M0Z0NGw3TGxFSW1GTlljZDJFQy14OHhCQ3J6ZnpwSDFTZFRlSEdVSTFsXzRPY2FKUUcyMWFNOEdSYzZnNFczdGRldVhocU1WTGlvSndkREl4WWJtZEJYbVpndnIxTmFtcDlubklIUmJJVDg?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-01",
-      "cat": "market"
-    },
-    {
-      "title": "今週のお手頃野菜(令和8年11月30日更新)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
-      "source": "農林水産省",
-      "date": "2026-11-30",
-      "cat": "toyosu"
-    },
-    {
-      "title": "卸売市場市民感謝デー（11月）を開催しました！",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZd0tNSnlrcmZ1SU11dUdlamxKRXc3TXFjTDBHM3lQc1pCZjN0NzhhZFdZQnNTTU1HSC1NbGF0QU9pTTdSWUYwcUZrU25EUWpfWE1GWk5fLUZnYW5qZU9mQmRqQVE?oc=5",
-      "source": "大分市",
-      "date": "2026-11-14",
-      "cat": "market"
-    },
-    {
       "title": "【通期決算発表】 加藤産業：独立系の総合食品卸大手。常温流通事業が主…(フィスコ)",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2d1WEdZZHl0ajVuSHlUa1JQZFpHY1VPOW4xRjZ6LUJKekFBQk5pTFJNbGRaNm5mWXlJSjAzUXhrWGxGNzhQb1N2NkRQY2h4eERHMlNCU0hfRnRaaEtYR3JOSm9JdFdCYXRoS0RpV0JvYVEza0lRaHNOOWxqay1MNEJNenpwanM?oc=5",
       "source": "Yahoo!ファイナンス",
       "date": "2026-11-12",
       "cat": "business"
-    },
-    {
-      "title": "夏休み親子市場せり見学会を開催しました！",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xemZuXzdnYzVXUnc2WkI4VnRPSEFYbVZ4a1UzcXJOUkZ4VXVRenhLQUQ0Yzdjb3FZbUs0SVNGTnJLRjF5a1ZTMG90emtmckI0aU5MMlY1TzZpYUkxNDZpa1JYNzhoOEV6U0R5c2o5ZmgyZm5sd1pFalBMcHUxZGM?oc=5",
-      "source": "新潟市",
-      "date": "2026-10-21",
-      "cat": "market"
-    },
-    {
-      "title": "卸売市場市民感謝デー（10月）を開催しました！",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaY0tzWjNheE9zU25ZUU9INXpzaHctSmhwQUlCUkoyWk5IZy1VeVZ1Z1JqZnVVaktxQ3RsTWF6N3h6aFNZMnk1T2dJSi1VSE8tbjgyLThOVDJFSFlYbTlyUk5Ibm8?oc=5",
-      "source": "大分市",
-      "date": "2026-10-10",
-      "cat": "market"
-    },
-    {
-      "title": "関西の花き流通を支える大阪鶴見花き地方卸売市場：近畿農政局",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KUmVIbW5KZG9fcW1BTWhSVEJRRUZ1ZHRsclNYcDNBX1c1NnRLSGQ0TzNjRlY3UFZQRDJqSVI0cndmUWpmOFFlNFg0alBTTHU3eVpwYkhQVUtaM0M2aTJPR0ViVU9mVDUyY205TmZmSGk2dWx4OWdEMU9ZQk5VUQ?oc=5",
-      "source": "農林水産省",
-      "date": "2026-09-29",
-      "cat": "market"
     },
     {
       "title": "［論説］青果卸の約４割「赤字」 安定供給を産地と探れ",
@@ -80,39 +38,11 @@
       "cat": "business"
     },
     {
-      "title": "卸売市場の社会見学が始まりました！",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UZHo1bXpUeklVTEp4M0xkUXJSaW9kMWZ2REZVWVY5dGVoTXRkOTdOMHJZeldTX2YtZHJyTWZoeHE2OTFUWUJLcjVRbUpib2d5dXpidEVRSGpCb1VzNlp2ZEFTVFA?oc=5",
-      "source": "大分市",
-      "date": "2026-09-24",
-      "cat": "market"
-    },
-    {
-      "title": "市場からのお知らせ",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVURMNWVJVk81M3IxU0ZRUkQtV290VE9oN3JnQ0lpbW4xNTVVTFREUHM4TnplV3d2QlJKUzFJc0l5XzViOFBneHN2Qk1WSDJ5TC1HZTdTSGhjSC1ScmUxYlV3czNwcjNGWTRuY0M3SEJOMzVBWDZ6cjVwUS1WdGVYTThpd2c5Zw?oc=5",
-      "source": "木更津市",
-      "date": "2026-09-18",
-      "cat": "toyosu"
-    },
-    {
       "title": "東京都中央卸売市場の生き残りポイントは「品質管理」と「市場ブランド」 中間まとめで存続に強い危機感 人手不足に物流問題",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kSjVmOWhEejBOckM3cGJLTS1SdFg0MEFNNXNxcTJOb0RuajYzZkQyMVA5Zng0d2lYb1VNQkZrTC1YR3RGNTZSNnh5YXl6QQ?oc=5",
       "source": "FNNプライムオンライン",
       "date": "2026-09-17",
       "cat": "toyosu"
-    },
-    {
-      "title": "山梨産ブドウ 東京で販促 大田市場でトップセールス",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41UUlNZS1tMXJMV0RkQVVhYUtyYWQ4OVk2UXRDYm1YZjVock43dHo2VGR1NC1pMW5wQlpFeTJ4RS1VMGlfTE5xdG8tLU9ETlVtLW1TRFJvNA?oc=5",
-      "source": "日本農業新聞",
-      "date": "2026-09-05",
-      "cat": "toyosu"
-    },
-    {
-      "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年9月、東京都中央卸売市場）：関東農政局",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91M1djVjVFSUZnekYweWhpUGUyWDhkeDlYejlZOEtidGdZOWNUNlVHdkt5cHpFZVMwSmlZMzdUeXloVHloNTlySl92SkNqVlVZd2h3b3NwRVowN1ppMjZRWmRWaDk5R2I4VldV?oc=5",
-      "source": "農林水産省",
-      "date": "2026-08-31",
-      "cat": "market"
     },
     {
       "title": "食品卸が営業と物流を代行 人手不足に悩む地方メーカーの販路拡大を支える新ビジネス",
@@ -122,10 +52,10 @@
       "cat": "business"
     },
     {
-      "title": "令和8年度 トップセールス・国内外への訪問",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lT2g2dXo4Z3ZGWDZuNGlKUTk2S042RDdJNzdQcFV0V0FHM2U3ei0teGw5VWxqUGJaSWxxVG0taDF6TEhlX3Y1Zmp1YmlVUjZjWThMbDdyaXM3YjJvQXpmeDR2dklQMW0zX0lJ?oc=5",
-      "source": "福島県ホームページ",
-      "date": "2026-07-31",
+      "title": "【夏休み2026】豊洲千客万来「親子で学ぶ中央卸売市場」8/21-22",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBERmVqZ0x5ZjA5S0drZXpvc1Y5RmpYNldOb3NLTG4xaGxSZDhrN3lmbUozR2prTjFYWG9yNmV3T0VuOFpNWk5QS0IyazY5TnIyR2JjWXJfLVB6Zmtz?oc=5",
+      "source": "リセマム",
+      "date": "2026-07-30",
       "cat": "toyosu"
     },
     {
@@ -157,13 +87,6 @@
       "cat": "business"
     },
     {
-      "title": "２６２０ 資金ショートは２０５６年度に８年前倒し 東京都中央卸売市場会計、２０２６年経営レポート どらったら！！",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb0xLYTJ6eDV1WkxhbzgzTnFqVWRNcmxMMGc1OUVEMDZoZHJzQU1oaXlFdV9GYjNQbmxER0tmR1BnOGg0MGpEWmlOWVFhR25MS1hxZ084bFJpdUFIaU1xSERBWGVwT0E5dkE?oc=5",
-      "source": "どらったら！！",
-      "date": "2026-06-07",
-      "cat": "toyosu"
-    },
-    {
       "title": "東京都中央卸売市場大田市場で、香川県産青果物のトップセールスを行いました",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yc2piSXdfZHc0bHZacHBYWnJzR3JwZ1oxcVRUMmRPdm9wYjNwelNjeEViWjBSRTZHS1Y1aGpjV3dRbTY2MGthWXhNRThCTl9kQ3RGMzUwYU5FNHZVT1A4d18wUTZiWkNwZnR6LUtyVmdnRzhBSkRnSU9TZEtEQjA?oc=5",
       "source": "香川県公式ホームページ",
@@ -178,11 +101,32 @@
       "cat": "toyosu"
     },
     {
-      "title": "令和8年 中央卸売市場本場「新年初市」が開催されます",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45dy1HMlZhSHNqRWx4eWFmRFdvZk1pWmxTc1lrX2xPWjBaNzJ3VXVOQWYzMXFzNkk3M2Q1QkNPdmN5VTEwMkNOTzRvUGNFcy1waHpYZjBXQWNpMUFJUi1GVFN4TzRhb3huSUJlVU9wTQ?oc=5",
-      "source": "名古屋市公式ウェブサイト",
-      "date": "2025-12-23",
-      "cat": "market"
+      "title": "豊洲市場と営業権 – 卸売市場流通についての諸問題",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFA3SjgyYVNRRDQ1by1xSzdadFNvS1hVWjdrQi1kTUlJSkdYVDJRTXd6VldVV3NsSEREb1dFNQ?oc=5",
+      "source": "fdsupply.org",
+      "date": "2025-04-06",
+      "cat": "toyosu"
+    },
+    {
+      "title": "「大田市場花き紹介動画」を公開します‼ 日本一の花市場 大田市場から日常に彩りを",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jTE8yV3B5Vkhpc1FKWEtYbEdfTXBMM0RFbEVQYmlNeTk2QTFKVF9FSFZrNkN6dUR6V280SXZnSHZ5VnRuWThpMmlzUVJuTEVXcldTd2szckJuX2pNbzlISW9aY3p4UDIybTZZb3UxcWhlTXRj?oc=5",
+      "source": "都庁総合ホームページ",
+      "date": "2025-03-27",
+      "cat": "toyosu"
+    },
+    {
+      "title": "東京都中央卸売市場豊洲市場視察",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HcHJpQWN0ZERHei11MWVKWm1oeGZiNDcyTnhmRXg3SjRKZmpBSUxtVGNnOGNlRUhENnR0dmxfZlJ2SFhrOG1GcFpVb2RCay1YRGNaRmZ1MXc4aGI3b0lHci1LQ1dtZVoyaTRUS2Vn?oc=5",
+      "source": "内閣府ホームページ",
+      "date": "2020-01-09",
+      "cat": "toyosu"
+    },
+    {
+      "title": "東京都、中央卸売市場長を更迭へ 豊洲市場めぐり人事",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11c3BwTWNzRWdjWDN5SFlwN3d0MlBscnZ1OFBMclJfZHNYMmxXanNXOFE0WjVkQ1NBRTZOMmFWV08zQ3p3eEtsdEo3bFhUTFdPXzR6RENXdG1JTmVPME8yeVJTNVpNZw?oc=5",
+      "source": "朝日新聞",
+      "date": "2016-10-13",
+      "cat": "toyosu"
     }
   ]
 }
