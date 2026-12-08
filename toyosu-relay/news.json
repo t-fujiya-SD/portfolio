@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:45:42+09:00",
+  "updated": "2026-12-08T16:12:34+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -17,16 +17,16 @@
   ],
   "items": [
     {
+      "title": "東京都中央卸売市場管理部／板橋市場転配送拠点整備事業方針策定支援業務／ＮＸ総研に",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLdVdoaWhycnR0S2MwVTFHSi1mMjlXUHdFRExHcUpVSXZvR1UzRWU1RG5vNkZCUm9RY2tXNUJ6Qm9odDF2SDVF?oc=5",
+      "source": "日刊建設工業新聞",
+      "date": "2026-12-08",
+      "cat": "toyosu"
+    },
+    {
       "title": "年末を前に仙台市中央卸売市場を郡市長が視察 生鮮食品の入荷状況を確認",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IWS1iaDRGRlFZZ2NWb2JyZ2c4RzQxWUZBdmdKR1dScnVGVlhGaGdmMlFSRjNNYnJmeUN3TjZTaFBVZUxJSjNWeTNaM0p6bjg?oc=5",
       "source": "khb東日本放送",
-      "date": "2026-12-04",
-      "cat": "market"
-    },
-    {
-      "title": "年末年始の食卓を彩る食材の価格は？ 郡市長が中央卸売市場を視察し海産物などの入荷状況確認〈仙台市〉（仙台放送）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oQlFHaDFWWXhwT2hHSEp2VzJLTzhxRGoteFJfdW10NG5pX2tpazFwd2djRW5UNEYtcnJ0TzhRclJlZU1lbGRWTWQ2a1pLVjRTcWtXT3I2T2FmX21XUXkwRUdCcWI2YWdwdVBJVFhkTVE1TWlibVN0dkpybGw3VE0?oc=5",
-      "source": "Yahoo!ニュース",
       "date": "2026-12-04",
       "cat": "market"
     },
@@ -87,18 +87,18 @@
       "cat": "toyosu"
     },
     {
+      "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54NVQwX003bDVaQnlJTXJrVDB0UmZDMmE4dUdDU2h5MDE3clFid2FGQnhRaWctTFcyQ2wxaUxuTE0ycnlJRGJaLU9aVjFGMGxqVXB2ajNmb3lRM09wNnVaZi1ORTVpUjlFMm1R?oc=5",
+      "source": "農林水産省",
+      "date": "2026-10-30",
+      "cat": "market"
+    },
+    {
       "title": "夏休み親子市場せり見学会を開催しました！",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xemZuXzdnYzVXUnc2WkI4VnRPSEFYbVZ4a1UzcXJOUkZ4VXVRenhLQUQ0Yzdjb3FZbUs0SVNGTnJLRjF5a1ZTMG90emtmckI0aU5MMlY1TzZpYUkxNDZpa1JYNzhoOEV6U0R5c2o5ZmgyZm5sd1pFalBMcHUxZGM?oc=5",
       "source": "新潟市",
       "date": "2026-10-21",
       "cat": "market"
-    },
-    {
-      "title": "【10/5東京都中央卸売市場の「次期経営計画（第2期）中間まとめ」について】都議会第3回定例会...",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ydWhXeE1tNURDMUp5amdsRWc4WnB3anhBdVJVMlV3S24zR2NiV1lyZXc3dFEyUXIwWm1wZUFYdEpKdFdDSDF4SnBhU0lzWThJcW9nbFNjYjdaNEZyQXBB?oc=5",
-      "source": "選挙ドットコム",
-      "date": "2026-10-07",
-      "cat": "toyosu"
     },
     {
       "title": "［論説］青果卸の約４割「赤字」 安定供給を産地と探れ",
