@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:12:34+09:00",
+  "updated": "2026-12-09T14:59:20+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -45,6 +45,13 @@
       "cat": "market"
     },
     {
+      "title": "郡市長が中央卸売市場を視察 年末に向けた食材を確認＜仙台＞",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsQTcwNVRMOUhYYmEwcGhGaXV2X2V0ZEJXQnRCMVQ1M0tKdVRfTnpIMERiaVlsaWlZNXVidFhCaWNmSG1NTEl3cTJTbw?oc=5",
+      "source": "TVer",
+      "date": "2026-12-04",
+      "cat": "market"
+    },
+    {
       "title": "今週のお手頃野菜(令和8年12月4日更新)",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
       "source": "農林水産省",
@@ -59,11 +66,11 @@
       "cat": "market"
     },
     {
-      "title": "【話題】12月の野菜の卸売価格と入荷量 全体的に平年並みか～北陸農政局＜新潟＞",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RbzAxQzVlU2pmWENvRkxDSjltVDhCVFpDMlQ0dVA2X3RxRzJRb0Jpczc2M2RLQnp6MXZTc3lXdW93anhoa0dINkJwN2hLM2otc25jZW5OQ3pyQ2ZZOTZR?oc=5",
-      "source": "新潟ニュース NST",
+      "title": "＜最新＞地震乗り越え初荷 熊本産「デコポン」大田市場でトップセールス 応援消費呼びかけ",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYmhBQlljNTNFNjcwNnNJOWVyQkM5WlYxTF9vbW1PRE1HZERlZ0d0clE4dkIwdmFXODZXXzR1SERUOHdDRVVXaHRjNUc4NXRHNGgwMk14cmhpTVk?oc=5",
+      "source": "日本農業新聞",
       "date": "2026-12-01",
-      "cat": "market"
+      "cat": "toyosu"
     },
     {
       "title": "卸売市場市民感謝デー（11月）を開催しました！",
@@ -101,13 +108,6 @@
       "cat": "market"
     },
     {
-      "title": "［論説］青果卸の約４割「赤字」 安定供給を産地と探れ",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4cER3bmFHdHd0SDBGRWVFd3Z1YXRaTkZVU2hZdHlPVG5pN1drcjBMZEJTVnlLSTRmR2RjUUJwWVJNZnBFTlNlcnNtQlRzbjdtNi02NllWcWFHVDQ?oc=5",
-      "source": "日本農業新聞",
-      "date": "2026-09-29",
-      "cat": "business"
-    },
-    {
       "title": "トモシア、食品卸3社の物流・販売基盤を共通化",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5TNkNPQXdVcDJNRzZLQy1uM21HTDJhTUdCUjZ6ZldubGNGNE1vVUllbW1CamJqWTZ2WjFiZUZ1aDRGSWxWOWMxeFdn?oc=5",
       "source": "LOGISTICS TODAY",
@@ -130,16 +130,9 @@
     },
     {
       "title": "東京都中央卸売市場の生き残りポイントは「品質管理」と「市場ブランド」 中間まとめで存続に強い危機感 人手不足に物流問題",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kSjVmOWhEejBOckM3cGJLTS1SdFg0MEFNNXNxcTJOb0RuajYzZkQyMVA5Zng0d2lYb1VNQkZrTC1YR3RGNTZSNnh5YXl6QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JQ0RPSVBkRm9IRi1Qd2tTMG9hQ0lCenNWWVNDckxUZndwck4xbHlSeTdxMmlfaUt0NzBpUTc0NVBON0JHOGJZVTZLbFJ1djdDdHU1dTlVUU9Uc0N2cGRj?oc=5",
       "source": "FNNプライムオンライン",
       "date": "2026-09-17",
-      "cat": "toyosu"
-    },
-    {
-      "title": "山梨産ブドウ 東京で販促 大田市場でトップセールス",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41UUlNZS1tMXJMV0RkQVVhYUtyYWQ4OVk2UXRDYm1YZjVock43dHo2VGR1NC1pMW5wQlpFeTJ4RS1VMGlfTE5xdG8tLU9ETlVtLW1TRFJvNA?oc=5",
-      "source": "日本農業新聞",
-      "date": "2026-09-05",
       "cat": "toyosu"
     },
     {
@@ -168,6 +161,13 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZ2Qwak5sY1VXM2tzWU1MTDNaS3pfZ2tQZkRpcWEyc3BFM3RiOHc1eU5nNU5CeXJ4R19VV3hWRVM3djZmWnFNQlo4dXo1eG5yWGwwUG5ldlI4QkVsRnkyTk1KV1VhMDk0SmQwMw?oc=5",
       "source": "日本経済新聞",
       "date": "2026-06-22",
+      "cat": "business"
+    },
+    {
+      "title": "中部圏の青果卸売会社12社、共同物流インフラ確立へ共同で新会社設立",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JcVJhUHFvZ0FzVFNDVjVnbS1NZ1ZuVENXUzl1SkJ3bF9XLUEzSTFDcElyRzIzbV8zN0U5YWpfSWZidk93RlZ2UmVjRQ?oc=5",
+      "source": "LOGI-BIZ online",
+      "date": "2026-06-17",
       "cat": "business"
     },
     {
