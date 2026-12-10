@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:59:20+09:00",
+  "updated": "2026-12-10T18:52:15+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -45,13 +45,6 @@
       "cat": "market"
     },
     {
-      "title": "郡市長が中央卸売市場を視察 年末に向けた食材を確認＜仙台＞",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsQTcwNVRMOUhYYmEwcGhGaXV2X2V0ZEJXQnRCMVQ1M0tKdVRfTnpIMERiaVlsaWlZNXVidFhCaWNmSG1NTEl3cTJTbw?oc=5",
-      "source": "TVer",
-      "date": "2026-12-04",
-      "cat": "market"
-    },
-    {
       "title": "今週のお手頃野菜(令和8年12月4日更新)",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
       "source": "農林水産省",
@@ -62,6 +55,13 @@
       "title": "高松市中央卸売市場 2027年の初せりは1月5日",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nSjByU3l1SFZKV285RGFFbXlKNl9zb0FCZ1YtMWFraFFQa2h6LTlrNGlLUHFCUkJSb0ppXzJrNWw5WmhoWTBPZExrOE5XSmls?oc=5",
       "source": "KSBニュース",
+      "date": "2026-12-01",
+      "cat": "market"
+    },
+    {
+      "title": "高松市中央卸売市場 2027年の初せりは1月5日 (KSB瀬戸内海放送)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFhld1c1LXhXMVUzQVVvTllKQktLM2R2WWttcEtxaUYxR0hqWnlHc1VtTWlodmRZR3ctOFpVRWhfa3JMRFdoVDhhQmwtS0pMbmNUUUtwbE5mUF9rdkxOMzRzbU1OQ2RucFFmaGhScDRVMl9wallnVlBYaXhkUWpZcFZMMDRMOUlEOWVWMldn?oc=5",
+      "source": "Yahoo!ニュース",
       "date": "2026-12-01",
       "cat": "market"
     },
@@ -87,13 +87,6 @@
       "cat": "business"
     },
     {
-      "title": "近くも遠くもなった 卸売市場 鬼頭弥生 農学博士 連載「口福の源」",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlSEQwNGhlVDBxX01sYkRJUW0zd0tzR05oS2pYRGdKVk9WZFlvSE9BOXZWa2lmVmZGVzh6NEdYdkp2MmVBbG9DdXZGY2psYjlrbUxsWkxjZUNpdw?oc=5",
-      "source": "株式会社共同通信社",
-      "date": "2026-11-11",
-      "cat": "toyosu"
-    },
-    {
       "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54NVQwX003bDVaQnlJTXJrVDB0UmZDMmE4dUdDU2h5MDE3clFid2FGQnhRaWctTFcyQ2wxaUxuTE0ycnlJRGJaLU9aVjFGMGxqVXB2ajNmb3lRM09wNnVaZi1ORTVpUjlFMm1R?oc=5",
       "source": "農林水産省",
@@ -106,6 +99,20 @@
       "source": "新潟市",
       "date": "2026-10-21",
       "cat": "market"
+    },
+    {
+      "title": "黒毛和牛しゃぶしゃぶの無料試食も！年に一度開放の東京食肉市場まつり 品川駅近く",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sYkR2N2RxQk1sVk51Ui1NSllSTDRwT1BvS1FPVWtELTFkYmpmTC1nWDFPTXI3eGZNR1FaWE9henplRDNwNld6OTJ6V3AySE45clE?oc=5",
+      "source": "いこーよニュース",
+      "date": "2026-10-13",
+      "cat": "toyosu"
+    },
+    {
+      "title": "【10/5東京都中央卸売市場の「次期経営計画（第2期）中間まとめ」について】都議会第3回定例会...",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ydWhXeE1tNURDMUp5amdsRWc4WnB3anhBdVJVMlV3S24zR2NiV1lyZXc3dFEyUXIwWm1wZUFYdEpKdFdDSDF4SnBhU0lzWThJcW9nbFNjYjdaNEZyQXBB?oc=5",
+      "source": "選挙ドットコム",
+      "date": "2026-10-07",
+      "cat": "toyosu"
     },
     {
       "title": "トモシア、食品卸3社の物流・販売基盤を共通化",
@@ -176,13 +183,6 @@
       "source": "物流ニュースのLNEWS",
       "date": "2026-06-16",
       "cat": "business"
-    },
-    {
-      "title": "東京都中央卸売市場大田市場で、香川県産青果物のトップセールスを行いました",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yc2piSXdfZHc0bHZacHBYWnJzR3JwZ1oxcVRUMmRPdm9wYjNwelNjeEViWjBSRTZHS1Y1aGpjV3dRbTY2MGthWXhNRThCTl9kQ3RGMzUwYU5FNHZVT1A4d18wUTZiWkNwZnR6LUtyVmdnRzhBSkRnSU9TZEtEQjA?oc=5",
-      "source": "香川県公式ホームページ",
-      "date": "2026-02-13",
-      "cat": "toyosu"
     }
   ]
 }
