@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:01:17+09:00",
+  "updated": "2026-12-12T20:19:58+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -38,25 +38,32 @@
       "cat": "market"
     },
     {
-      "title": "年末の縁起物・ナメタガレイの本格入荷開始 初めて仙台みそ味の煮つけも振舞われる 仙台市中央卸売市場",
+      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBad0I5UHBybmMzT29HTDhEejdjbFhCQWJ2N041X1psRXpRTmNSMV9WQVBIZ2tjZ0xiOWdhalIxTmd0bDZBQS1PbkhNNA?oc=5",
+      "source": "TVer",
+      "date": "2026-12-11",
+      "cat": "market"
+    },
+    {
+      "title": "縁起物・ナメタガレイの入荷本格化 宮城の食卓・年越しの定番 仙台市中央卸売市場",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Hbi1id3RRb1pBOTJ3UVVnUHB5amkxRENxRmVTVlJLQ1BvM0tGVjhEVnhGbW1MNV9mcGxCSFZlTzd2b18zTVV1Yk8wandpNkJuZ2tENUR4MA?oc=5",
       "source": "TBS NEWS DIG",
       "date": "2026-12-11",
       "cat": "market"
     },
     {
-      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（ミヤギテレビ）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSGZHblBpaDRsYWwyUTJraFl4VHB3d1c1cmJ4ODRPUnlNSmFaZUJKeTBaRV9odHQ5NndKV2FUZEJNQXY3bFFLcGdlVGxIdXhGR3pTZi1WbDYxSkw5OHlPc1dzV0lyVE5UbWpKdjVKc1FLd0RkQkpTMEFGUFktVm8?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-11",
+      "title": "京都の“じゃないほう市場”？「京都市中央市場」の早朝せり見学に行ってみた(1/2)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSjJ5Z0Nwbmg1UlM4ZDJNVFE3ZUZma3ZmUFFwRzQyV2FCcHlxTW5qOU9ReHdNdFA3Mko1RFEwRkVvcTVIV2dRbjM3UTc0NjVFS08ydnRR0gFbQVVfeXFMTndWSm5nVjlRTzRBdkpOeHZ5Vnlvb1VlRXY2X2NoWlJJd1JyMi02YjZPM0dqWmFjOUd5Q25Yc1pEeE1CMjZJNkVkRnYyS0JwN1FrdlJsUnNDTkRZVQ?oc=5",
+      "source": "ウォーカープラス",
+      "date": "2026-12-08",
       "cat": "market"
     },
     {
-      "title": "宮城の年越しにはやっぱり「ナメタ」 仙台市場への入荷が本格化",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CLVZscEtON0RzRjFhb2UzTlVpNV9IcmRlWU0wZy1PMzUtOHlNN2ZQVEhZd0NEWGs4TV8zdnR0WTZhRVRDSHdUbFNodHVRTWJ0a2dBUllYM2h0M1k?oc=5",
-      "source": "河北新報オンライン",
-      "date": "2026-12-11",
-      "cat": "market"
+      "title": "東京都中央卸売市場管理部／板橋市場転配送拠点整備事業方針策定支援業務／ＮＸ総研に",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLdVdoaWhycnR0S2MwVTFHSi1mMjlXUHdFRExHcUpVSXZvR1UzRWU1RG5vNkZCUm9RY2tXNUJ6Qm9odDF2SDVF?oc=5",
+      "source": "日刊建設工業新聞",
+      "date": "2026-12-08",
+      "cat": "toyosu"
     },
     {
       "title": "高松市中央卸売市場 2027年の初せりは1月5日",
@@ -66,10 +73,17 @@
       "cat": "market"
     },
     {
-      "title": "卸売市場市民感謝デー（11月）を開催しました！",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZd0tNSnlrcmZ1SU11dUdlamxKRXc3TXFjTDBHM3lQc1pCZjN0NzhhZFdZQnNTTU1HSC1NbGF0QU9pTTdSWUYwcUZrU25EUWpfWE1GWk5fLUZnYW5qZU9mQmRqQVE?oc=5",
-      "source": "大分市",
-      "date": "2026-11-14",
+      "title": "＜最新＞地震乗り越え初荷 熊本産「デコポン」大田市場でトップセールス 応援消費呼びかけ",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYmhBQlljNTNFNjcwNnNJOWVyQkM5WlYxTF9vbW1PRE1HZERlZ0d0clE4dkIwdmFXODZXXzR1SERUOHdDRVVXaHRjNUc4NXRHNGgwMk14cmhpTVk?oc=5",
+      "source": "日本農業新聞",
+      "date": "2026-12-01",
+      "cat": "toyosu"
+    },
+    {
+      "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54NVQwX003bDVaQnlJTXJrVDB0UmZDMmE4dUdDU2h5MDE3clFid2FGQnhRaWctTFcyQ2wxaUxuTE0ycnlJRGJaLU9aVjFGMGxqVXB2ajNmb3lRM09wNnVaZi1ORTVpUjlFMm1R?oc=5",
+      "source": "農林水産省",
+      "date": "2026-10-30",
       "cat": "market"
     },
     {
@@ -87,6 +101,20 @@
       "cat": "business"
     },
     {
+      "title": "市場からのお知らせ",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVURMNWVJVk81M3IxU0ZRUkQtV290VE9oN3JnQ0lpbW4xNTVVTFREUHM4TnplV3d2QlJKUzFJc0l5XzViOFBneHN2Qk1WSDJ5TC1HZTdTSGhjSC1ScmUxYlV3czNwcjNGWTRuY0M3SEJOMzVBWDZ6cjVwUS1WdGVYTThpd2c5Zw?oc=5",
+      "source": "木更津市",
+      "date": "2026-09-18",
+      "cat": "toyosu"
+    },
+    {
+      "title": "東京都中央卸売市場の生き残りポイントは「品質管理」と「市場ブランド」 中間まとめで存続に強い危機感 人手不足に物流問題",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JQ0RPSVBkRm9IRi1Qd2tTMG9hQ0lCenNWWVNDckxUZndwck4xbHlSeTdxMmlfaUt0NzBpUTc0NVBON0JHOGJZVTZLbFJ1djdDdHU1dTlVUU9Uc0N2cGRj?oc=5",
+      "source": "FNNプライムオンライン",
+      "date": "2026-09-17",
+      "cat": "toyosu"
+    },
+    {
       "title": "大手食品卸の高成長続く 新たな機能ビジネスも好業績に寄与（日本食糧新聞）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BRVNmcTM1bDI3ZENEZlZOWVQybkZqMG1rWTN6eXNGdGNoZW5LcVI0ay00QnZRbmxsN1BaUnU0RUdVdVoyVGgySlVxSHVLdFhsRmVVQmFOcUI2cVJaOFdTdFpVUmUxOWFXaGNHWkVWdndWdDA0NTVqU2c5NXg5cFU?oc=5",
       "source": "Yahoo!ニュース",
@@ -99,6 +127,13 @@
       "source": "月刊「事業構想」オンライン",
       "date": "2026-08-07",
       "cat": "business"
+    },
+    {
+      "title": "令和8年度 トップセールス・国内外への訪問",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lT2g2dXo4Z3ZGWDZuNGlKUTk2S042RDdJNzdQcFV0V0FHM2U3ei0teGw5VWxqUGJaSWxxVG0taDF6TEhlX3Y1Zmp1YmlVUjZjWThMbDdyaXM3YjJvQXpmeDR2dklQMW0zX0lJ?oc=5",
+      "source": "福島県ホームページ",
+      "date": "2026-07-31",
+      "cat": "toyosu"
     },
     {
       "title": "食品卸 メーカー支援の新たな形 営業や物流を代行",
@@ -127,6 +162,27 @@
       "source": "物流ニュースのLNEWS",
       "date": "2026-06-16",
       "cat": "business"
+    },
+    {
+      "title": "２６２０ 資金ショートは２０５６年度に８年前倒し 東京都中央卸売市場会計、２０２６年経営レポート どらったら！！",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb0xLYTJ6eDV1WkxhbzgzTnFqVWRNcmxMMGc1OUVEMDZoZHJzQU1oaXlFdV9GYjNQbmxER0tmR1BnOGg0MGpEWmlOWVFhR25MS1hxZ084bFJpdUFIaU1xSERBWGVwT0E5dkE?oc=5",
+      "source": "どらったら！！",
+      "date": "2026-06-07",
+      "cat": "toyosu"
+    },
+    {
+      "title": "東京都中央卸売市場大田市場で、香川県産青果物のトップセールスを行いました",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yc2piSXdfZHc0bHZacHBYWnJzR3JwZ1oxcVRUMmRPdm9wYjNwelNjeEViWjBSRTZHS1Y1aGpjV3dRbTY2MGthWXhNRThCTl9kQ3RGMzUwYU5FNHZVT1A4d18wUTZiWkNwZnR6LUtyVmdnRzhBSkRnSU9TZEtEQjA?oc=5",
+      "source": "香川県公式ホームページ",
+      "date": "2026-02-13",
+      "cat": "toyosu"
+    },
+    {
+      "title": "東京都中央卸売市場・豊洲市場",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9abnUyLWI2TWtuY0tKa1FoZlMwRUtHeDVsejhNTmwwck1sZi1iZ2ZhWlQ2OHgyU2xsQUdnM05mdzdpY1hNZGhGMzZoZTlFOWxQMHBiRVFwZmM3enM?oc=5",
+      "source": "GO TOKYO, The Official Tokyo Travel Guide",
+      "date": "2025-12-25",
+      "cat": "toyosu"
     }
   ]
 }
