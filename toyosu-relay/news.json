@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:19:58+09:00",
+  "updated": "2026-12-13T18:13:47+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -24,6 +24,13 @@
       "cat": "market"
     },
     {
+      "title": "宮城県の年取り魚 ナメタガレイの入荷が本格化 仙台市中央卸売市場",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiNk9pWURsdDg3Y2FsS0pDVTZHZ1JkY2w5djNCVmtRbjM0Uzl4RHgzenE0c0pUYmhXVVhoUHJuMlVMRHVfVXZNQ3ozMUp1WmM?oc=5",
+      "source": "khb東日本放送",
+      "date": "2026-12-11",
+      "cat": "market"
+    },
+    {
       "title": "2026年末の生鮮食品市況「野菜は平年をやや上回る」「ブリは平年並み」「タイ・ハマチは前年をやや上回る」高松中央卸売市場",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cUxaM3BudlMxTEowWlQzaUkwdzJsTDg2anl0UERCeWMzRVEzRGJNQzlFWnpiZ1gtXzJNLWpQblN2cm5kVm1SMzRkSldzaVFRSjZNNDlnNkFFOHRWTldDSXNLNnV1Skd6bWJjd2lraGgxVDJtNTVNMTlJM2VCRnM?oc=5",
       "source": "Yahoo!ニュース",
@@ -31,9 +38,9 @@
       "cat": "market"
     },
     {
-      "title": "宮城県の年取り魚 ナメタガレイの入荷が本格化 仙台市中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiNk9pWURsdDg3Y2FsS0pDVTZHZ1JkY2w5djNCVmtRbjM0Uzl4RHgzenE0c0pUYmhXVVhoUHJuMlVMRHVfVXZNQ3ozMUp1WmM?oc=5",
-      "source": "khb東日本放送",
+      "title": "縁起物・ナメタガレイの入荷本格化 宮城の食卓・年越しの定番 仙台市中央卸売市場",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Hbi1id3RRb1pBOTJ3UVVnUHB5amkxRENxRmVTVlJLQ1BvM0tGVjhEVnhGbW1MNV9mcGxCSFZlTzd2b18zTVV1Yk8wandpNkJuZ2tENUR4MA?oc=5",
+      "source": "TBS NEWS DIG",
       "date": "2026-12-11",
       "cat": "market"
     },
@@ -45,9 +52,9 @@
       "cat": "market"
     },
     {
-      "title": "縁起物・ナメタガレイの入荷本格化 宮城の食卓・年越しの定番 仙台市中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Hbi1id3RRb1pBOTJ3UVVnUHB5amkxRENxRmVTVlJLQ1BvM0tGVjhEVnhGbW1MNV9mcGxCSFZlTzd2b18zTVV1Yk8wandpNkJuZ2tENUR4MA?oc=5",
-      "source": "TBS NEWS DIG",
+      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（ミヤギテレビ）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSGZHblBpaDRsYWwyUTJraFl4VHB3d1c1cmJ4ODRPUnlNSmFaZUJKeTBaRV9odHQ5NndKV2FUZEJNQXY3bFFLcGdlVGxIdXhGR3pTZi1WbDYxSkw5OHlPc1dzV0lyVE5UbWpKdjVKc1FLd0RkQkpTMEFGUFktVm8?oc=5",
+      "source": "Yahoo!ニュース",
       "date": "2026-12-11",
       "cat": "market"
     },
@@ -84,7 +91,7 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54NVQwX003bDVaQnlJTXJrVDB0UmZDMmE4dUdDU2h5MDE3clFid2FGQnhRaWctTFcyQ2wxaUxuTE0ycnlJRGJaLU9aVjFGMGxqVXB2ajNmb3lRM09wNnVaZi1ORTVpUjlFMm1R?oc=5",
       "source": "農林水産省",
       "date": "2026-10-30",
-      "cat": "market"
+      "cat": "toyosu"
     },
     {
       "title": "トモシア、食品卸3社の物流・販売基盤を共通化",
@@ -122,6 +129,13 @@
       "cat": "business"
     },
     {
+      "title": "【ビジナビ】昭和2年創業の米子市にある青果卸売会社 デジタル技術を活用した業務の効率化 2024年問題の物流問題への取り組みも 鳥取県米子市（2026年8月27日掲載）｜日本海テレビNEWS NNN",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOElqSWt2WWhCMWtXeFBoRlhGOXFvemRPVXZ1QjRjQ0xFM1pXYklMQ0xVVjNDLXNsNWxYTEtFWFNTUzA1MzM0eDY2UDlnbUpEektwUzNvYlNNTkFXZlo2TVFYdlBvcTFIQUZYejVBYi1oOW5GN3FFYVJPa1ZVM0VUTWlUYnVSd0E?oc=5",
+      "source": "日テレNEWS NNN",
+      "date": "2026-08-27",
+      "cat": "business"
+    },
+    {
       "title": "食品卸が営業と物流を代行 人手不足に悩む地方メーカーの販路拡大を支える新ビジネス",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcS1CLW4xaExiSFpIYXI0UndaU3NPUFcyNGJOS1lPRDcwTS12RU5Fa3JxTWg1MDdHX210aFRvTzF2QmVPa1h4ZkQ0TGptam44cmVreXJKLUFKdEJyZ1R4aTloZ0h2N2tPb0Y1dXhFd3NHT1BfTGxVOElTbTRLN002MFU2RVdDQQ?oc=5",
       "source": "月刊「事業構想」オンライン",
@@ -150,25 +164,11 @@
       "cat": "business"
     },
     {
-      "title": "中部圏の青果卸売会社12社、共同物流インフラ確立へ共同で新会社設立",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JcVJhUHFvZ0FzVFNDVjVnbS1NZ1ZuVENXUzl1SkJ3bF9XLUEzSTFDcElyRzIzbV8zN0U5YWpfSWZidk93RlZ2UmVjRQ?oc=5",
-      "source": "LOGI-BIZ online",
-      "date": "2026-06-17",
-      "cat": "business"
-    },
-    {
       "title": "中部圏の青果卸12社／共同物流会社を設立、2027年6月以降稼働へ",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsVjNZdlNydVJjdUpPWXIwbW92M2ZCX21FNkYtNHVPOFNvTWtneUJmeElOMU5zT0NraDdZNTBmV09DSmdIUF9JWFBqSU5xRnVtZl95QQ?oc=5",
       "source": "物流ニュースのLNEWS",
       "date": "2026-06-16",
       "cat": "business"
-    },
-    {
-      "title": "２６２０ 資金ショートは２０５６年度に８年前倒し 東京都中央卸売市場会計、２０２６年経営レポート どらったら！！",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb0xLYTJ6eDV1WkxhbzgzTnFqVWRNcmxMMGc1OUVEMDZoZHJzQU1oaXlFdV9GYjNQbmxER0tmR1BnOGg0MGpEWmlOWVFhR25MS1hxZ084bFJpdUFIaU1xSERBWGVwT0E5dkE?oc=5",
-      "source": "どらったら！！",
-      "date": "2026-06-07",
-      "cat": "toyosu"
     },
     {
       "title": "東京都中央卸売市場大田市場で、香川県産青果物のトップセールスを行いました",
