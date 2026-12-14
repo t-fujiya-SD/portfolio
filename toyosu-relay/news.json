@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:13:47+09:00",
+  "updated": "2026-12-14T18:37:06+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -16,6 +16,13 @@
     }
   ],
   "items": [
+    {
+      "title": "卸売市場市民感謝デー（12月）を開催しました！",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeTlTOVByaXZkZ3dhcXduc2V1OEh3ZzRKZXRMOEJxV0V2ZXZaWmF0NkRVeTNYVzBzZ255ekF4RGtGSmQxNHpPWDRPeW9LQnRadm9VVHd3Y0dUUjczbW4xNkhVS2o?oc=5",
+      "source": "大分市",
+      "date": "2026-12-12",
+      "cat": "market"
+    },
     {
       "title": "模擬せり体験を開催しました！",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU0RfZWZNcHRVSHoxMkdLR0NmNWU3MXRaYjZxZmlXU0FtWDBPV0RCQzFyT3JVdC16Sy16UEFScE9lOGdyM2V0cXkwMTVNcXhkYy0yUklRUmduZTFQWUhobTQzNmd1N1NURTZZeVpyRy1wbU9vQkx3dGRMc0w0Z19MWQ?oc=5",
@@ -52,13 +59,6 @@
       "cat": "market"
     },
     {
-      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（ミヤギテレビ）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSGZHblBpaDRsYWwyUTJraFl4VHB3d1c1cmJ4ODRPUnlNSmFaZUJKeTBaRV9odHQ5NndKV2FUZEJNQXY3bFFLcGdlVGxIdXhGR3pTZi1WbDYxSkw5OHlPc1dzV0lyVE5UbWpKdjVKc1FLd0RkQkpTMEFGUFktVm8?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-11",
-      "cat": "market"
-    },
-    {
       "title": "京都の“じゃないほう市場”？「京都市中央市場」の早朝せり見学に行ってみた(1/2)",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSjJ5Z0Nwbmg1UlM4ZDJNVFE3ZUZma3ZmUFFwRzQyV2FCcHlxTW5qOU9ReHdNdFA3Mko1RFEwRkVvcTVIV2dRbjM3UTc0NjVFS08ydnRR0gFbQVVfeXFMTndWSm5nVjlRTzRBdkpOeHZ5Vnlvb1VlRXY2X2NoWlJJd1JyMi02YjZPM0dqWmFjOUd5Q25Yc1pEeE1CMjZJNkVkRnYyS0JwN1FrdlJsUnNDTkRZVQ?oc=5",
       "source": "ウォーカープラス",
@@ -78,13 +78,6 @@
       "source": "KSBニュース",
       "date": "2026-12-01",
       "cat": "market"
-    },
-    {
-      "title": "＜最新＞地震乗り越え初荷 熊本産「デコポン」大田市場でトップセールス 応援消費呼びかけ",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYmhBQlljNTNFNjcwNnNJOWVyQkM5WlYxTF9vbW1PRE1HZERlZ0d0clE4dkIwdmFXODZXXzR1SERUOHdDRVVXaHRjNUc4NXRHNGgwMk14cmhpTVk?oc=5",
-      "source": "日本農業新聞",
-      "date": "2026-12-01",
-      "cat": "toyosu"
     },
     {
       "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
@@ -169,6 +162,13 @@
       "source": "物流ニュースのLNEWS",
       "date": "2026-06-16",
       "cat": "business"
+    },
+    {
+      "title": "２６２０ 資金ショートは２０５６年度に８年前倒し 東京都中央卸売市場会計、２０２６年経営レポート どらったら！！",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb0xLYTJ6eDV1WkxhbzgzTnFqVWRNcmxMMGc1OUVEMDZoZHJzQU1oaXlFdV9GYjNQbmxER0tmR1BnOGg0MGpEWmlOWVFhR25MS1hxZ084bFJpdUFIaU1xSERBWGVwT0E5dkE?oc=5",
+      "source": "どらったら！！",
+      "date": "2026-06-07",
+      "cat": "toyosu"
     },
     {
       "title": "東京都中央卸売市場大田市場で、香川県産青果物のトップセールスを行いました",
