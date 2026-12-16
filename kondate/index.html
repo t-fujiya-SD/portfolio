@@ -571,7 +571,7 @@ function saveMyName(v){
    古い画面で動き続ける（配信側のキャッシュも最大10分ある）。
    開いたとき・戻ってきたときに自分自身を取り直し、BUILD が違えば更新する。
    BUILD は kondate/stamp.sh が書き換える（kondate を直したら公開前に実行）。 */
-const BUILD = '20261117-175548';
+const BUILD = '20261216-002041';
 let updNext = '', updAt = 0;
 function hideUpdBar(){ const b = $('#updBar'); if(b) b.hidden = true; }
 function applyUpdate(){
@@ -1650,6 +1650,15 @@ async function pairCreate(token){
   saveSyncCfg(cfg); saveBase(snapshot());
   setSyncState('ok');
   return id;
+}
+/** トークンだけ入れ直す（期限切れ・取り消しのとき）。置き場所（Gist）と前回の同期（base）はそのままなので、
+    この端末と相手の変更を3方向マージで混ぜて同期を再開できる。新しいトークンで読めなければ、設定は変えない */
+async function replaceToken(token){
+  if(!syncCfg) throw new Error('not paired');
+  const cfg = Object.assign({}, syncCfg, {token:token.trim()});
+  await gistRead(cfg);                      // 読めるか先に確かめる（401 などはここで投げる）
+  saveSyncCfg(cfg);
+  return syncNow({loud:true});
 }
 /** 2台目：既にある共有データに参加する。この端末の中身は置き換わる */
 async function pairJoin(token, gistId){
@@ -5116,6 +5125,13 @@ function shareSectionHTML(){
         '<button class="btn sub sm" style="flex:1" id="shCopyPair">ペア設定をコピー</button></div>'+
       '<div class="tiny" style="margin-top:9px">もう1台に貼り付けると同じデータが見えます。'+
         '<b>この文字列にはトークンが入っています</b>ので、送り先に気をつけてください。</div>'+
+      '<div class="tiny" style="margin-top:12px;font-weight:800;color:var(--ink)">トークンが切れたとき（☁️ が ⚠️ のまま）</div>'+
+      '<div class="tiny" style="margin:4px 0 7px">'+
+        '<a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=kondate" target="_blank" rel="noopener" '+
+        'style="color:var(--p-d);font-weight:800">新しいトークンを発行</a>して貼り付けてください。'+
+        '置き場所はそのままで、2台の変更は消えずに混ざります。もう1台にも同じトークンを入れてください。</div>'+
+      '<input class="f" id="shNewToken" placeholder="ghp_..." autocapitalize="off" autocorrect="off" spellcheck="false">'+
+      '<button class="btn sub full sm" style="margin-top:8px" id="shRetoken">トークンを入れ直す</button>'+
       '<button class="btn sub sm full" style="margin-top:11px;color:var(--r)" id="shUnpair">接続を解除</button>'+
     '</div>';
   }
@@ -5146,6 +5162,13 @@ function bindShareSection(){
       if(navigator.clipboard && navigator.clipboard.writeText)
         navigator.clipboard.writeText(t).then(()=>toast('コピーしました'),()=>fallbackCopy(t));
       else fallbackCopy(t);
+    };
+    $('#shRetoken').onclick = async ()=>{
+      const tk = $('#shNewToken').value.trim();
+      if(!tk){ toast('トークンを貼り付けてください'); return; }
+      const rb = $('#shRetoken'); rb.textContent = '確認中…'; rb.disabled = true;
+      try{ await replaceToken(tk); openSettings(); }
+      catch(e){ rb.textContent = 'トークンを入れ直す'; rb.disabled = false; toast(syncErrMsg(e)); }
     };
     $('#shUnpair').onclick = ()=>{
       if(!confirm('接続を解除します。この端末のデータは残りますが、以後は同期されません。')) return;
