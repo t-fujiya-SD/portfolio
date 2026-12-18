@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:52:14+09:00",
+  "updated": "2026-12-18T09:53:27+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -16,6 +16,20 @@
     }
   ],
   "items": [
+    {
+      "title": "縁起物・ナメタガレイの入荷本格化 宮城の食卓・年越しの定番 仙台市中央卸売市場",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQmhsX0xVVHVOT05mYU5PUFRQcUQzbjJlRThJV1l4Vk5YbG9icEdiNFJqVkhQQ0t4RFgzZnlkZ19iWHhYck10X3ZsanBiSVh3a0t2ekppMnc2YkdCdGZrRTlNaWVDellZT3hIaHNkY2FZazBTTzNJTnRVREwtZTVSMU5yQlNTVnhUYWxDcS1jWS1mWVg1clktcDJiUTVHWFNCMXF5bEJXcFA5TEExZ2xZbVVzQkZ6RS1ueWVmRmdNWDRHTmV6VEhUTkNjd25ETXlkdThablVWMmJLS3ZXSGVPdm1zWEJtcmduTjZTWUl4WFJiWjVFMVE?oc=5",
+      "source": "TBS NEWS DIG",
+      "date": "2026-12-17",
+      "cat": "market"
+    },
+    {
+      "title": "約1,200社の飲食経営者を取材してきた「飲食の戦士たち」の再現ドラマ制作チームがドキュメンタリー型PR動画の制作サー",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fTXRsLWkxR1ZxMHdpeHVkN3hVV0RvTFRUVTU5V3JUT2JMZ0FRRWpqaGU0cU1QQ25ud2JXZmltaDFZUHh6Vm93WnMzZURWSm9nakhDVlh4cUdZdk82NmdtaG9lWEZGSVJfYTR0SExITTlFUFVvYmc?oc=5",
+      "source": "ニコニコニュース",
+      "date": "2026-12-17",
+      "cat": "business"
+    },
     {
       "title": "卸売市場市民感謝デー（12月）を開催しました！",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeTlTOVByaXZkZ3dhcXduc2V1OEh3ZzRKZXRMOEJxV0V2ZXZaWmF0NkRVeTNYVzBzZ255ekF4RGtGSmQxNHpPWDRPeW9LQnRadm9VVHd3Y0dUUjczbW4xNkhVS2o?oc=5",
@@ -45,25 +59,18 @@
       "cat": "market"
     },
     {
-      "title": "縁起物・ナメタガレイの入荷本格化 宮城の食卓・年越しの定番 仙台市中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nSWxmSW1CNmdUR3B3MmktclVsZE9FbG55YlROVFpWOEhIS0tNeGpBdjYzbWN0dHRSd2VBdFphZm5xUXBaMTNQRlpITnRkV2lxSUxzLTFydVVPYnNfR0dJSUtyM3VSSE0?oc=5",
-      "source": "TBS NEWS DIG",
-      "date": "2026-12-11",
-      "cat": "market"
-    },
-    {
-      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBad0I5UHBybmMzT29HTDhEejdjbFhCQWJ2N041X1psRXpRTmNSMV9WQVBIZ2tjZ0xiOWdhalIxTmd0bDZBQS1PbkhNNA?oc=5",
-      "source": "TVer",
-      "date": "2026-12-11",
-      "cat": "market"
-    },
-    {
       "title": "今週のお手頃野菜(令和8年12月11日更新)",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
       "source": "農林水産省",
       "date": "2026-12-11",
       "cat": "toyosu"
+    },
+    {
+      "title": "京都の“じゃないほう市場”？「京都市中央市場」の早朝せり見学に行ってみた(1/2)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSjJ5Z0Nwbmg1UlM4ZDJNVFE3ZUZma3ZmUFFwRzQyV2FCcHlxTW5qOU9ReHdNdFA3Mko1RFEwRkVvcTVIV2dRbjM3UTc0NjVFS08ydnRR0gFbQVVfeXFMTndWSm5nVjlRTzRBdkpOeHZ5Vnlvb1VlRXY2X2NoWlJJd1JyMi02YjZPM0dqWmFjOUd5Q25Yc1pEeE1CMjZJNkVkRnYyS0JwN1FrdlJsUnNDTkRZVQ?oc=5",
+      "source": "ウォーカープラス",
+      "date": "2026-12-08",
+      "cat": "market"
     },
     {
       "title": "高松市中央卸売市場 2027年の初せりは1月5日",
@@ -80,6 +87,13 @@
       "cat": "toyosu"
     },
     {
+      "title": "【通期決算発表】 加藤産業：独立系の総合食品卸大手。常温流通事業が主…(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2d1WEdZZHl0ajVuSHlUa1JQZFpHY1VPOW4xRjZ6LUJKekFBQk5pTFJNbGRaNm5mWXlJSjAzUXhrWGxGNzhQb1N2NkRQY2h4eERHMlNCU0hfRnRaaEtYR3JOSm9JdFdCYXRoS0RpV0JvYVEza0lRaHNOOWxqay1MNEJNenpwanM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "date": "2026-11-12",
+      "cat": "business"
+    },
+    {
       "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54NVQwX003bDVaQnlJTXJrVDB0UmZDMmE4dUdDU2h5MDE3clFid2FGQnhRaWctTFcyQ2wxaUxuTE0ycnlJRGJaLU9aVjFGMGxqVXB2ajNmb3lRM09wNnVaZi1ORTVpUjlFMm1R?oc=5",
       "source": "農林水産省",
@@ -91,6 +105,13 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sYkR2N2RxQk1sVk51Ui1NSllSTDRwT1BvS1FPVWtELTFkYmpmTC1nWDFPTXI3eGZNR1FaWE9henplRDNwNld6OTJ6V3AySE45clE?oc=5",
       "source": "いこーよニュース",
       "date": "2026-10-13",
+      "cat": "toyosu"
+    },
+    {
+      "title": "【10/5東京都中央卸売市場の「次期経営計画（第2期）中間まとめ」について】都議会第3回定例会...",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ydWhXeE1tNURDMUp5amdsRWc4WnB3anhBdVJVMlV3S24zR2NiV1lyZXc3dFEyUXIwWm1wZUFYdEpKdFdDSDF4SnBhU0lzWThJcW9nbFNjYjdaNEZyQXBB?oc=5",
+      "source": "選挙ドットコム",
+      "date": "2026-10-07",
       "cat": "toyosu"
     },
     {
@@ -108,13 +129,6 @@
       "cat": "business"
     },
     {
-      "title": "全国卸流通特集：日本加工食品卸協会・時岡肯平専務理事 2つの物流規制に懸念",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NODJiU0daYW02Y2tibnRnYzJhTU9nWVZfd29ycldERFhoTFBDN3dGNDhOMWFfdkJaZUZfWGZQZDVaMjdZNk9NMjdxQm1tS0FucTRVRGg1XzhRSEY0djhZTHpLcHYtc2p6?oc=5",
-      "source": "日本食糧新聞・電子版",
-      "date": "2026-09-28",
-      "cat": "business"
-    },
-    {
       "title": "市場からのお知らせ",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVURMNWVJVk81M3IxU0ZRUkQtV290VE9oN3JnQ0lpbW4xNTVVTFREUHM4TnplV3d2QlJKUzFJc0l5XzViOFBneHN2Qk1WSDJ5TC1HZTdTSGhjSC1ScmUxYlV3czNwcjNGWTRuY0M3SEJOMzVBWDZ6cjVwUS1WdGVYTThpd2c5Zw?oc=5",
       "source": "木更津市",
@@ -127,13 +141,6 @@
       "source": "FNNプライムオンライン",
       "date": "2026-09-17",
       "cat": "toyosu"
-    },
-    {
-      "title": "大手食品卸の高成長続く 新たな機能ビジネスも好業績に寄与（日本食糧新聞）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BRVNmcTM1bDI3ZENEZlZOWVQybkZqMG1rWTN6eXNGdGNoZW5LcVI0ay00QnZRbmxsN1BaUnU0RUdVdVoyVGgySlVxSHVLdFhsRmVVQmFOcUI2cVJaOFdTdFpVUmUxOWFXaGNHWkVWdndWdDA0NTVqU2c5NXg5cFU?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-08-31",
-      "cat": "business"
     },
     {
       "title": "食品卸が営業と物流を代行 人手不足に悩む地方メーカーの販路拡大を支える新ビジネス",
@@ -175,13 +182,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yc2piSXdfZHc0bHZacHBYWnJzR3JwZ1oxcVRUMmRPdm9wYjNwelNjeEViWjBSRTZHS1Y1aGpjV3dRbTY2MGthWXhNRThCTl9kQ3RGMzUwYU5FNHZVT1A4d18wUTZiWkNwZnR6LUtyVmdnRzhBSkRnSU9TZEtEQjA?oc=5",
       "source": "香川県公式ホームページ",
       "date": "2026-02-13",
-      "cat": "toyosu"
-    },
-    {
-      "title": "インターネット都政モニターアンケート結果 生鮮食料品等の購買意識 〉 Q16 東京都中央卸売市場の認知|1月",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wNEFBMThJRExadlJ6WDQ2d25pVXhNck1ldHBrcG1KVXhndDdkcWNfU2tlSW9lM0EzTGZMN2pSQlRTQjliU2JLVG1ZMlVSa3ljOWpxcTBaNmNzdUlEWFlrTXZTWmNDVzlLYmEtaGxTWWRGM3FQ?oc=5",
-      "source": "都庁総合ホームページ",
-      "date": "2026-01-21",
       "cat": "toyosu"
     }
   ]
