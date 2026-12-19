@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:48:24+09:00",
+  "updated": "2026-12-20T08:57:09+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -16,6 +16,13 @@
     }
   ],
   "items": [
+    {
+      "title": "韓国・イチゴの卸売価格が1万ウォン台に下落する中、ホテルのイチゴビュッフェは最高16万5,000ウォン",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qM2JRamxQcjVaVmg0V2RDUndhWGp2U0YycnB0MUFhekRrTnJVWEVpVUVtajRMUzVrNTEzTHhNeFdsYTNSZVUyQXNxc2VDdjBnSjAtQUN1OG5ZQVUzNTltZlAtOU1WNnlFaWZnMkR6M01PU25a?oc=5",
+      "source": "BigGo ファイナンス",
+      "date": "2026-12-19",
+      "cat": "market"
+    },
     {
       "title": "今週のお手頃野菜(令和8年12月18日更新)",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
@@ -59,11 +66,11 @@
       "cat": "market"
     },
     {
-      "title": "2026年末の生鮮食品市況「野菜は平年をやや上回る」「ブリは平年並み」「タイ・ハマチは前年をやや上回る」高松中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cUxaM3BudlMxTEowWlQzaUkwdzJsTDg2anl0UERCeWMzRVEzRGJNQzlFWnpiZ1gtXzJNLWpQblN2cm5kVm1SMzRkSldzaVFRSjZNNDlnNkFFOHRWTldDSXNLNnV1Skd6bWJjd2lraGgxVDJtNTVNMTlJM2VCRnM?oc=5",
-      "source": "Yahoo!ニュース",
+      "title": "トーホー、ベトナム水産卸に40％出資 シンガポールには新店舗開設",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yXzJnOXFvWDN6S2M5MUFMVTJBOW5vZUtMMjM0ZTJWS0RibHdURkw3OXZxbVpheUtmLTUwbmh1dUc2R1dySjNuYk1YeUkxSy1XSDhKQ0hKMmZaWE9qek82aVpzdDFMWEVNS0JZZUpOT3ZDUjRvXzhtZQ?oc=5",
+      "source": "Tokyo Brief",
       "date": "2026-12-11",
-      "cat": "market"
+      "cat": "business"
     },
     {
       "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（2026年12月10日掲載）",
@@ -164,13 +171,6 @@
       "cat": "business"
     },
     {
-      "title": "決算:長野の青果卸R&CHD、純利益38％減 26年3月期",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZ2Qwak5sY1VXM2tzWU1MTDNaS3pfZ2tQZkRpcWEyc3BFM3RiOHc1eU5nNU5CeXJ4R19VV3hWRVM3djZmWnFNQlo4dXo1eG5yWGwwUG5ldlI4QkVsRnkyTk1KV1VhMDk0SmQwMw?oc=5",
-      "source": "日本経済新聞",
-      "date": "2026-06-22",
-      "cat": "business"
-    },
-    {
       "title": "中部圏の青果卸12社／共同物流会社を設立、2027年6月以降稼働へ",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsVjNZdlNydVJjdUpPWXIwbW92M2ZCX21FNkYtNHVPOFNvTWtneUJmeElOMU5zT0NraDdZNTBmV09DSmdIUF9JWFBqSU5xRnVtZl95QQ?oc=5",
       "source": "物流ニュースのLNEWS",
@@ -178,10 +178,10 @@
       "cat": "business"
     },
     {
-      "title": "東京都中央卸売市場大田市場で、香川県産青果物のトップセールスを行いました",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yc2piSXdfZHc0bHZacHBYWnJzR3JwZ1oxcVRUMmRPdm9wYjNwelNjeEViWjBSRTZHS1Y1aGpjV3dRbTY2MGthWXhNRThCTl9kQ3RGMzUwYU5FNHZVT1A4d18wUTZiWkNwZnR6LUtyVmdnRzhBSkRnSU9TZEtEQjA?oc=5",
-      "source": "香川県",
-      "date": "2026-02-13",
+      "title": "インターネット都政モニターアンケート結果 生鮮食料品等の購買意識 〉 Q16 東京都中央卸売市場の認知|1月",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wNEFBMThJRExadlJ6WDQ2d25pVXhNck1ldHBrcG1KVXhndDdkcWNfU2tlSW9lM0EzTGZMN2pSQlRTQjliU2JLVG1ZMlVSa3ljOWpxcTBaNmNzdUlEWFlrTXZTWmNDVzlLYmEtaGxTWWRGM3FQ?oc=5",
+      "source": "都庁総合ホームページ",
+      "date": "2026-01-21",
       "cat": "toyosu"
     }
   ]
