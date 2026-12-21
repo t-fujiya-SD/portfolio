@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:57:09+09:00",
+  "updated": "2026-12-21T09:35:40+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -27,7 +27,7 @@
       "title": "今週のお手頃野菜(令和8年12月18日更新)",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
       "source": "農林水産省",
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "cat": "toyosu"
     },
     {
@@ -66,13 +66,6 @@
       "cat": "market"
     },
     {
-      "title": "トーホー、ベトナム水産卸に40％出資 シンガポールには新店舗開設",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yXzJnOXFvWDN6S2M5MUFMVTJBOW5vZUtMMjM0ZTJWS0RibHdURkw3OXZxbVpheUtmLTUwbmh1dUc2R1dySjNuYk1YeUkxSy1XSDhKQ0hKMmZaWE9qek82aVpzdDFMWEVNS0JZZUpOT3ZDUjRvXzhtZQ?oc=5",
-      "source": "Tokyo Brief",
-      "date": "2026-12-11",
-      "cat": "business"
-    },
-    {
       "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（2026年12月10日掲載）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDZXZpS2h6aTdwZ1gwZlNDYXQ1dFRWSVVfNmx3bDhwREZ3bjFDamM4VXdhb3dLRTF4TWN4U251d21RSFp6bnJHa3gzS2M2S1VEd2R2Mm5fOV9vMWxpcmdzQkFJM0hIYjdEUU5ldW83a3BRSDgtX3YyVUxfeTlLTkk?oc=5",
       "source": "日テレNEWS NNN",
@@ -84,6 +77,13 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBLdVdoaWhycnR0S2MwVTFHSi1mMjlXUHdFRExHcUpVSXZvR1UzRWU1RG5vNkZCUm9RY2tXNUJ6Qm9odDF2SDVF?oc=5",
       "source": "日刊建設工業新聞",
       "date": "2026-12-08",
+      "cat": "toyosu"
+    },
+    {
+      "title": "【中央卸売市場】12月イベント情報",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RNFFxSUhQUjcxakxLeTZTQ01qY1B5czFINzFtX3FLanpwMXdUOFdSejNJSzVPcWUzMU1CblRVNThROTk4aTA4N3dlN0ZDdXZLODl4YmEyYnN5WkhWc2Z6RDc4V0NlUkVQ?oc=5",
+      "source": "My TOKYO - 東京都公式ポータルサイト",
+      "date": "2026-12-02",
       "cat": "toyosu"
     },
     {
@@ -171,18 +171,18 @@
       "cat": "business"
     },
     {
+      "title": "決算:長野の青果卸R&CHD、純利益38％減 26年3月期",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZ2Qwak5sY1VXM2tzWU1MTDNaS3pfZ2tQZkRpcWEyc3BFM3RiOHc1eU5nNU5CeXJ4R19VV3hWRVM3djZmWnFNQlo4dXo1eG5yWGwwUG5ldlI4QkVsRnkyTk1KV1VhMDk0SmQwMw?oc=5",
+      "source": "日本経済新聞",
+      "date": "2026-06-22",
+      "cat": "business"
+    },
+    {
       "title": "中部圏の青果卸12社／共同物流会社を設立、2027年6月以降稼働へ",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsVjNZdlNydVJjdUpPWXIwbW92M2ZCX21FNkYtNHVPOFNvTWtneUJmeElOMU5zT0NraDdZNTBmV09DSmdIUF9JWFBqSU5xRnVtZl95QQ?oc=5",
       "source": "物流ニュースのLNEWS",
       "date": "2026-06-16",
       "cat": "business"
-    },
-    {
-      "title": "インターネット都政モニターアンケート結果 生鮮食料品等の購買意識 〉 Q16 東京都中央卸売市場の認知|1月",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wNEFBMThJRExadlJ6WDQ2d25pVXhNck1ldHBrcG1KVXhndDdkcWNfU2tlSW9lM0EzTGZMN2pSQlRTQjliU2JLVG1ZMlVSa3ljOWpxcTBaNmNzdUlEWFlrTXZTWmNDVzlLYmEtaGxTWWRGM3FQ?oc=5",
-      "source": "都庁総合ホームページ",
-      "date": "2026-01-21",
-      "cat": "toyosu"
     }
   ]
 }
