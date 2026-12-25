@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:41:11+09:00",
+  "updated": "2026-12-25T10:32:45+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -38,13 +38,6 @@
       "cat": "toyosu"
     },
     {
-      "title": "縁起物・ナメタガレイの入荷本格化 宮城の食卓・年越しの定番 仙台市中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9URUVhM1Q5dzFfekNaUHl2ZzFQd1Nxa2xJYk5pSVFGdFI4VVB5M1I1enJTZV90TTRmblBSSWdlVHR3U045cWRWUEQxYWJFOXdodzdPMUZ4QUFCZ3pSTkdZ?oc=5",
-      "source": "TBS NEWS DIG",
-      "date": "2026-12-17",
-      "cat": "market"
-    },
-    {
       "title": "卸売市場市民感謝デー（12月）を開催しました！",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeTlTOVByaXZkZ3dhcXduc2V1OEh3ZzRKZXRMOEJxV0V2ZXZaWmF0NkRVeTNYVzBzZ255ekF4RGtGSmQxNHpPWDRPeW9LQnRadm9VVHd3Y0dUUjczbW4xNkhVS2o?oc=5",
       "source": "大分市",
@@ -55,6 +48,13 @@
       "title": "宮城県の年取り魚 ナメタガレイの入荷が本格化 仙台市中央卸売市場",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiNk9pWURsdDg3Y2FsS0pDVTZHZ1JkY2w5djNCVmtRbjM0Uzl4RHgzenE0c0pUYmhXVVhoUHJuMlVMRHVfVXZNQ3ozMUp1WmM?oc=5",
       "source": "khb東日本放送",
+      "date": "2026-12-11",
+      "cat": "market"
+    },
+    {
+      "title": "2026年末の生鮮食品市況「野菜は平年をやや上回る」「ブリは平年並み」「タイ・ハマチは前年をやや上回る」高松中央卸売市場",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cUxaM3BudlMxTEowWlQzaUkwdzJsTDg2anl0UERCeWMzRVEzRGJNQzlFWnpiZ1gtXzJNLWpQblN2cm5kVm1SMzRkSldzaVFRSjZNNDlnNkFFOHRWTldDSXNLNnV1Skd6bWJjd2lraGgxVDJtNTVNMTlJM2VCRnM?oc=5",
+      "source": "Yahoo!ニュース",
       "date": "2026-12-11",
       "cat": "market"
     },
@@ -94,18 +94,18 @@
       "cat": "toyosu"
     },
     {
+      "title": "【通期決算発表】 加藤産業：独立系の総合食品卸大手。常温流通事業が主…(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2d1WEdZZHl0ajVuSHlUa1JQZFpHY1VPOW4xRjZ6LUJKekFBQk5pTFJNbGRaNm5mWXlJSjAzUXhrWGxGNzhQb1N2NkRQY2h4eERHMlNCU0hfRnRaaEtYR3JOSm9JdFdCYXRoS0RpV0JvYVEza0lRaHNOOWxqay1MNEJNenpwanM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "date": "2026-11-12",
+      "cat": "business"
+    },
+    {
       "title": "中央卸売市場で「横浜市場まつり」 マグロ解体ショーや模擬せりも",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HMEJPX256V1JtY3NBRjZfdmF1ckhUZDNBck9BMnAxWmNQeEFXUUtVUnhiZWpjbFNRdFlaUDE5ZnR0OEVGUzNVd2V3elM5dV9X?oc=5",
       "source": "ヨコハマ経済新聞",
       "date": "2026-11-10",
       "cat": "market"
-    },
-    {
-      "title": "トラックの荷物、下ろすのは誰の仕事？ 2027年の新ルールに食品卸業界が懸念（日本食糧新聞）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNWJZSnk3NlJ1VUp1Ml9HemZvSlJzb2pIczFFNkl1dG8xbnFFWkkzUWtZRDdhY3hPYVJsODctTnJ3bklidGpOc1Z0RmVHdk1mdmNGZnNiQXpQS0NGOVQ1QWlSaDV3QzdkbzJyZjBuZE5jeG5QN1NCR2tHakpXSlU?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-11-04",
-      "cat": "business"
     },
     {
       "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
