@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:32:45+09:00",
+  "updated": "2026-12-26T10:28:41+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -17,6 +17,13 @@
   ],
   "items": [
     {
+      "title": "今週のお手頃野菜(令和8年12月25日更新)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
+      "source": "農林水産省",
+      "date": "2026-12-25",
+      "cat": "toyosu"
+    },
+    {
       "title": "市場せり見学会を開催しました！",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GYWRfOGUyWXl2WXhDLVl4SlRaeVpwd25PR1N0SDRNNHI2NHFfVUxFdS0wYlE5TDI1SzhKcnBqN0hXY0VHdnRaYkJ0MGJvWFRJc1NJemtEbnBpSmVaS3RFNjJ2LWZzUEV6NE1HcWs2Nmt4ZnQzcllfSW5FS0E?oc=5",
       "source": "新潟市",
@@ -28,13 +35,6 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHMTdUSnVWMHJNOG93UExpajdXSEZqN1hfaGlScDFsQXloeVRnVU5QTEFPVFNEckpaSTNmZUs0T2stQjc5eG9n?oc=5",
       "source": "日刊建設工業新聞",
       "date": "2026-12-22",
-      "cat": "toyosu"
-    },
-    {
-      "title": "今週のお手頃野菜(令和8年12月18日更新)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
-      "source": "農林水産省",
-      "date": "2026-12-18",
       "cat": "toyosu"
     },
     {
