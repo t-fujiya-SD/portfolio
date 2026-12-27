@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:28:41+09:00",
+  "updated": "2026-12-27T09:58:39+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -20,7 +20,7 @@
       "title": "今週のお手頃野菜(令和8年12月25日更新)",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
       "source": "農林水産省",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "cat": "toyosu"
     },
     {
@@ -129,6 +129,13 @@
       "cat": "business"
     },
     {
+      "title": "全国卸流通特集：日本加工食品卸協会・時岡肯平専務理事 2つの物流規制に懸念",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NODJiU0daYW02Y2tibnRnYzJhTU9nWVZfd29ycldERFhoTFBDN3dGNDhOMWFfdkJaZUZfWGZQZDVaMjdZNk9NMjdxQm1tS0FucTRVRGg1XzhRSEY0djhZTHpLcHYtc2p6?oc=5",
+      "source": "日本食糧新聞・電子版",
+      "date": "2026-09-28",
+      "cat": "business"
+    },
+    {
       "title": "東京都中央卸売市場の生き残りポイントは「品質管理」と「市場ブランド」 中間まとめで存続に強い危機感 人手不足に物流問題",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JQ0RPSVBkRm9IRi1Qd2tTMG9hQ0lCenNWWVNDckxUZndwck4xbHlSeTdxMmlfaUt0NzBpUTc0NVBON0JHOGJZVTZLbFJ1djdDdHU1dTlVUU9Uc0N2cGRj?oc=5",
       "source": "FNNプライムオンライン",
@@ -168,13 +175,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZ2Qwak5sY1VXM2tzWU1MTDNaS3pfZ2tQZkRpcWEyc3BFM3RiOHc1eU5nNU5CeXJ4R19VV3hWRVM3djZmWnFNQlo4dXo1eG5yWGwwUG5ldlI4QkVsRnkyTk1KV1VhMDk0SmQwMw?oc=5",
       "source": "日本経済新聞",
       "date": "2026-06-22",
-      "cat": "business"
-    },
-    {
-      "title": "中部圏の青果卸売会社12社、共同物流インフラ確立へ共同で新会社設立",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JcVJhUHFvZ0FzVFNDVjVnbS1NZ1ZuVENXUzl1SkJ3bF9XLUEzSTFDcElyRzIzbV8zN0U5YWpfSWZidk93RlZ2UmVjRQ?oc=5",
-      "source": "LOGI-BIZ online",
-      "date": "2026-06-17",
       "cat": "business"
     },
     {
