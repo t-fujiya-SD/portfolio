@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:28:38+09:00",
+  "updated": "2026-12-29T12:53:35+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -17,6 +17,41 @@
   ],
   "items": [
     {
+      "title": "糸魚川青果卸売市場、29日を最後に閉場 80年以上の歴史に幕、入荷や買参人が減少",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSbkZwZXRpeFZDb21OVzFPT3NON3ByS3Y4ZkprZ0xTUWhLd2JFZmhMTUx4QnVmQ0ZfQVJmZkZ0eTREMXo3UTBfRi1JOGQ3aVdockN3dkppRGl4SmxuTnc?oc=5",
+      "source": "新潟日報",
+      "date": "2026-12-28",
+      "cat": "market"
+    },
+    {
+      "title": "東京都中央卸売市場で設備の交換作業中に男性が首挟まれ死亡 警視庁（テレビ朝日系（ANN））",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zYzRhM1NHMXdLakpCcGVBUlcwX1VpMTZ5aGRDRzhCMlZTWFplaEEwejFTUlRRWGM4VnNpcklqQnZFZExDOUhHbDEtTW1ob2tjRGZhWmFyYkJNWHFpZ3o0UW13SVFmNkNNbXpPMHhsMC1lODJ1dkpoQnNoWHdrZUE?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-28",
+      "cat": "toyosu"
+    },
+    {
+      "title": "東京都中央卸売市場で設備の交換作業中に男性が首挟まれ死亡 警視庁",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE14akR2Qm10LVB3QWJtNUV0bndkek1ZZzIzUFo2S1k0bTV6SlBLclduUlBzRWpselBjN1J2Q2hZT1hXWmFEUE0zUHBKZVZXeUtjc2xsdm4xYmwzTjJrZkVwdDJsVi1nZHZFeFI4Ti1NNjdydw?oc=5",
+      "source": "テレ朝NEWS",
+      "date": "2026-12-28",
+      "cat": "toyosu"
+    },
+    {
+      "title": "東京都中央卸売市場で設備の交換作業中に男性が首挟まれ死亡 警視庁 (テレビ朝日系（ANN）)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd3V4U2dtVDlTbVpCZEF3RE1TMDcyN2ZnWm5pajgzQjRtUS0tM3MxWkFndi03YzZpdjVRbVB2aXVYbUtnN0Z5ZjgtQS1pTUN4bWYzWDBFQTBvX3dqd052OHlQS0NLWWcxb05ySk5TZ1BzWFNtZUlsSXpKYzVNYmlmSFFuWlY5RGMwTDJMbGhR?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-28",
+      "cat": "toyosu"
+    },
+    {
+      "title": "今週のお手頃野菜(令和8年12月25日更新)",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
+      "source": "農林水産省",
+      "date": "2026-12-25",
+      "cat": "toyosu"
+    },
+    {
       "title": "市場せり見学会を開催しました！",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GYWRfOGUyWXl2WXhDLVl4SlRaeVpwd25PR1N0SDRNNHI2NHFfVUxFdS0wYlE5TDI1SzhKcnBqN0hXY0VHdnRaYkJ0MGJvWFRJc1NJemtEbnBpSmVaS3RFNjJ2LWZzUEV6NE1HcWs2Nmt4ZnQzcllfSW5FS0E?oc=5",
       "source": "新潟市",
@@ -29,13 +64,6 @@
       "source": "日刊建設工業新聞",
       "date": "2026-12-22",
       "cat": "toyosu"
-    },
-    {
-      "title": "縁起物・ナメタガレイの入荷本格化 宮城の食卓・年越しの定番 仙台市中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9URUVhM1Q5dzFfekNaUHl2ZzFQd1Nxa2xJYk5pSVFGdFI4VVB5M1I1enJTZV90TTRmblBSSWdlVHR3U045cWRWUEQxYWJFOXdodzdPMUZ4QUFCZ3pSTkdZ?oc=5",
-      "source": "TBS NEWS DIG",
-      "date": "2026-12-17",
-      "cat": "market"
     },
     {
       "title": "卸売市場市民感謝デー（12月）を開催しました！",
@@ -52,21 +80,7 @@
       "cat": "market"
     },
     {
-      "title": "2026年末の生鮮食品市況「野菜は平年をやや上回る」「ブリは平年並み」「タイ・ハマチは前年をやや上回る」高松中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54cUxaM3BudlMxTEowWlQzaUkwdzJsTDg2anl0UERCeWMzRVEzRGJNQzlFWnpiZ1gtXzJNLWpQblN2cm5kVm1SMzRkSldzaVFRSjZNNDlnNkFFOHRWTldDSXNLNnV1Skd6bWJjd2lraGgxVDJtNTVNMTlJM2VCRnM?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-12-11",
-      "cat": "market"
-    },
-    {
-      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBad0I5UHBybmMzT29HTDhEejdjbFhCQWJ2N041X1psRXpRTmNSMV9WQVBIZ2tjZ0xiOWdhalIxTmd0bDZBQS1PbkhNNA?oc=5",
-      "source": "TVer",
-      "date": "2026-12-11",
-      "cat": "market"
-    },
-    {
-      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（2026年12月10日掲載）｜ミヤテレNEWS NNN",
+      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（2026年12月10日掲載）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDZXZpS2h6aTdwZ1gwZlNDYXQ1dFRWSVVfNmx3bDhwREZ3bjFDamM4VXdhb3dLRTF4TWN4U251d21RSFp6bnJHa3gzS2M2S1VEd2R2Mm5fOV9vMWxpcmdzQkFJM0hIYjdEUU5ldW83a3BRSDgtX3YyVUxfeTlLTkk?oc=5",
       "source": "日テレNEWS NNN",
       "date": "2026-12-10",
@@ -101,11 +115,25 @@
       "cat": "toyosu"
     },
     {
-      "title": "トラックの荷物、下ろすのは誰の仕事？ 2027年の新ルールに食品卸業界が懸念（日本食糧新聞）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNWJZSnk3NlJ1VUp1Ml9HemZvSlJzb2pIczFFNkl1dG8xbnFFWkkzUWtZRDdhY3hPYVJsODctTnJ3bklidGpOc1Z0RmVHdk1mdmNGZnNiQXpQS0NGOVQ1QWlSaDV3QzdkbzJyZjBuZE5jeG5QN1NCR2tHakpXSlU?oc=5",
-      "source": "Yahoo!ニュース",
-      "date": "2026-11-04",
+      "title": "【通期決算発表】 加藤産業：独立系の総合食品卸大手。常温流通事業が主…(フィスコ)",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2d1WEdZZHl0ajVuSHlUa1JQZFpHY1VPOW4xRjZ6LUJKekFBQk5pTFJNbGRaNm5mWXlJSjAzUXhrWGxGNzhQb1N2NkRQY2h4eERHMlNCU0hfRnRaaEtYR3JOSm9JdFdCYXRoS0RpV0JvYVEza0lRaHNOOWxqay1MNEJNenpwanM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "date": "2026-11-12",
       "cat": "business"
+    },
+    {
+      "title": "中央卸売市場で「横浜市場まつり」 マグロ解体ショーや模擬せりも",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HMEJPX256V1JtY3NBRjZfdmF1ckhUZDNBck9BMnAxWmNQeEFXUUtVUnhiZWpjbFNRdFlaUDE5ZnR0OEVGUzNVd2V3elM5dV9X?oc=5",
+      "source": "ヨコハマ経済新聞",
+      "date": "2026-11-10",
+      "cat": "market"
+    },
+    {
+      "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54NVQwX003bDVaQnlJTXJrVDB0UmZDMmE4dUdDU2h5MDE3clFid2FGQnhRaWctTFcyQ2wxaUxuTE0ycnlJRGJaLU9aVjFGMGxqVXB2ajNmb3lRM09wNnVaZi1ORTVpUjlFMm1R?oc=5",
+      "source": "農林水産省",
+      "date": "2026-10-30",
+      "cat": "market"
     },
     {
       "title": "［論説］青果卸の約４割「赤字」 安定供給を産地と探れ",
@@ -122,13 +150,6 @@
       "cat": "business"
     },
     {
-      "title": "東京都中央卸売市場の生き残りポイントは「品質管理」と「市場ブランド」 中間まとめで存続に強い危機感 人手不足に物流問題",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JQ0RPSVBkRm9IRi1Qd2tTMG9hQ0lCenNWWVNDckxUZndwck4xbHlSeTdxMmlfaUt0NzBpUTc0NVBON0JHOGJZVTZLbFJ1djdDdHU1dTlVUU9Uc0N2cGRj?oc=5",
-      "source": "FNNプライムオンライン",
-      "date": "2026-09-17",
-      "cat": "toyosu"
-    },
-    {
       "title": "食品卸が営業と物流を代行 人手不足に悩む地方メーカーの販路拡大を支える新ビジネス",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcS1CLW4xaExiSFpIYXI0UndaU3NPUFcyNGJOS1lPRDcwTS12RU5Fa3JxTWg1MDdHX210aFRvTzF2QmVPa1h4ZkQ0TGptam44cmVreXJKLUFKdEJyZ1R4aTloZ0h2N2tPb0Y1dXhFd3NHT1BfTGxVOElTbTRLN002MFU2RVdDQQ?oc=5",
       "source": "月刊「事業構想」オンライン",
@@ -136,25 +157,11 @@
       "cat": "business"
     },
     {
-      "title": "令和8年度 トップセールス・国内外への訪問",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lT2g2dXo4Z3ZGWDZuNGlKUTk2S042RDdJNzdQcFV0V0FHM2U3ei0teGw5VWxqUGJaSWxxVG0taDF6TEhlX3Y1Zmp1YmlVUjZjWThMbDdyaXM3YjJvQXpmeDR2dklQMW0zX0lJ?oc=5",
-      "source": "福島県ホームページ",
-      "date": "2026-07-31",
-      "cat": "toyosu"
-    },
-    {
       "title": "青果卸に“AI経営参謀”が常駐する時代へ",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwbmkyS0N5UFlBZjVnUjZjNUc2VzdSTVh1aHhfaUFhMS00S2Z1VksxWUpEWVhRUVBxaDNmOHpmdmJlMXpCU2JxVUEyUFlLU0Rtc0hmLTBESEVJVjZ3dTlGczBCb1JJX013dmww?oc=5",
       "source": "PR TIMES",
       "date": "2026-07-27",
       "cat": "business"
-    },
-    {
-      "title": "【現地取材・動画】小池都知事、卸売市場に導入の自動立体冷蔵倉庫とAGVを視察",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rM1Q1SThjRGRqSElkZUd3aHRFNXB6U1FjdTJvOVF5QmtidHN3elpuX0JfcnRvSFBQY2Y5eFZTeF8xMUVyVnF1R05Rbw?oc=5",
-      "source": "LOGI-BIZ online",
-      "date": "2026-07-07",
-      "cat": "toyosu"
     },
     {
       "title": "食品卸 メーカー支援の新たな形 営業や物流を代行",
@@ -176,13 +183,6 @@
       "source": "物流ニュースのLNEWS",
       "date": "2026-06-16",
       "cat": "business"
-    },
-    {
-      "title": "今週のお手頃野菜(令和8年12月25日更新)",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CY19tYXVQRUJ5RXhiZldSUjk4SFBSbXQ0OFBicmNYSnVXeC1LWWMzc1c1Z1JqR0tOb3RkVmJ0Zjh6bGFYNW1VRUc5cU9iMVNja3p3UTBkRjVITEN4Zk5KLVZ1VUpjV0dCbm9N?oc=5",
-      "source": "農林水産省",
-      "date": "1970-01-01",
-      "cat": "toyosu"
     }
   ]
 }
