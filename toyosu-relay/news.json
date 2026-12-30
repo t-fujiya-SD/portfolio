@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:53:35+09:00",
+  "updated": "2026-12-30T11:02:52+09:00",
   "source": "Google ニュース",
   "cats": [
     {
@@ -16,6 +16,20 @@
     }
   ],
   "items": [
+    {
+      "title": "ことし最後の威勢のいいかけ声 札幌市中央卸売市場で「せり納め」（STVニュース北海道）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JcnBVSEdrZGtKV0JmYTZQRXFGN3hhMV9oSHhpS1MxbGNyNkpSSG45S0UwWFBpV1BiMm1oOEl6dXBqY09ZWXhldDBndUZIMzJyb3VYN1JleTZ3b2tmRTBfVDNXUUNKUzZIaWt4eW55MDhUYTZxYnZqbTNNSGlYajg?oc=5",
+      "source": "Yahoo!ニュース",
+      "date": "2026-12-29",
+      "cat": "market"
+    },
+    {
+      "title": "ことし最後の威勢のいいかけ声 札幌市中央卸売市場で「せり納め」",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SNTFNd2RqRTgtZHF6MDZwYzVFNy14U0R1NkZMbE9qS0tiSVM4LUtVbGVVeXlOU2k3X0l1R0hWUmI2SVNNaGxEdWx4QQ?oc=5",
+      "source": "TVer",
+      "date": "2026-12-29",
+      "cat": "market"
+    },
     {
       "title": "糸魚川青果卸売市場、29日を最後に閉場 80年以上の歴史に幕、入荷や買参人が減少",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSbkZwZXRpeFZDb21OVzFPT3NON3ByS3Y4ZkprZ0xTUWhLd2JFZmhMTUx4QnVmQ0ZfQVJmZkZ0eTREMXo3UTBfRi1JOGQ3aVdockN3dkppRGl4SmxuTnc?oc=5",
@@ -80,13 +94,6 @@
       "cat": "market"
     },
     {
-      "title": "年越しの縁起物『ナメタガレイ』入荷本格化 仙台市中央卸売市場（2026年12月10日掲載）",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDZXZpS2h6aTdwZ1gwZlNDYXQ1dFRWSVVfNmx3bDhwREZ3bjFDamM4VXdhb3dLRTF4TWN4U251d21RSFp6bnJHa3gzS2M2S1VEd2R2Mm5fOV9vMWxpcmdzQkFJM0hIYjdEUU5ldW83a3BRSDgtX3YyVUxfeTlLTkk?oc=5",
-      "source": "日テレNEWS NNN",
-      "date": "2026-12-10",
-      "cat": "market"
-    },
-    {
       "title": "【中央卸売市場】12月イベント情報",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RNFFxSUhQUjcxakxLeTZTQ01qY1B5czFINzFtX3FLanpwMXdUOFdSejNJSzVPcWUzMU1CblRVNThROTk4aTA4N3dlN0ZDdXZLODl4YmEyYnN5WkhWc2Z6RDc4V0NlUkVQ?oc=5",
       "source": "My TOKYO - 東京都公式ポータルサイト",
@@ -120,13 +127,6 @@
       "source": "Yahoo!ファイナンス",
       "date": "2026-11-12",
       "cat": "business"
-    },
-    {
-      "title": "中央卸売市場で「横浜市場まつり」 マグロ解体ショーや模擬せりも",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HMEJPX256V1JtY3NBRjZfdmF1ckhUZDNBck9BMnAxWmNQeEFXUUtVUnhiZWpjbFNRdFlaUDE5ZnR0OEVGUzNVd2V3elM5dV9X?oc=5",
-      "source": "ヨコハマ経済新聞",
-      "date": "2026-11-10",
-      "cat": "market"
     },
     {
       "title": "指定野菜の入荷量及び卸売価格の見通し（令和8年11月、東京都中央卸売市場）：関東農政局",
